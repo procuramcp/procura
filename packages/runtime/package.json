@@ -13,7 +13,7 @@
   "dependencies": {
     "@procura/core": "workspace:*",
     "@procura/vault": "workspace:*",
-    "ajv": "^8.20.0"
+    "ajv": "^8.21.0"
   },
   "devDependencies": {
     "@procura/ingest": "workspace:*"
